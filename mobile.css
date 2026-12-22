@@ -5,59 +5,123 @@
 }
 
 body {
-  background-color: #ffcad4;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 1vh;
   height: 100dvh;
+  background-color: #ffcad4;
   color: #4a4e69;
 }
 
 #title {
+  height: 10vh;
   text-align: center;
   font-size: clamp(1.8rem, 8vmin, 3rem);
-  height: 10vh;
   text-decoration: underline;
 }
 
 .converter {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 6vh;
   height: 78dvh;
   width: clamp(280px, 90vw, 380px);
   background-color: #ffe5d9;
-  border: 1px solid black;
-  border-radius: 10px;
-  padding: 5px;
+  border-radius: 15px;
+  font-size: 1.3rem;
 }
 
 .amount {
-  height: 15vh;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  width: 100%;
+  gap: 1vh;
+}
+
+.from {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  width: 80%;
+}
+
+.from p {
+  margin-bottom: 1vh;
+}
+
+.to {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  width: 80%;
+}
+
+.to p {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1vh;
+}
+
+input {
+  height: 5vh;
+  width: 50%;
+  border-radius: 7px;
+  text-align: center;
+  border: white;
+  font-size: 1.2rem;
+  background-color: #ffffff;
 }
 
 .dropdown {
-  height: 20vh;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 1.5vh;
+  width: 100%;
 }
 
 select {
   color: #4a4e69;
+  height: 5vh;
+  width: 100%;
+  border-radius: 7px;
+  text-align: center;
+  border: white;
+  font-size: 1.1rem;
+  background-color: #ffffff;
+}
+
+#icon {
+  font-size: 2rem;
+  margin-top: 2vh;
 }
 
 .result {
-  height: 15vh;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 2vh;
+  width: 100%;
 }
 
 button {
   background-color: #f4acb7;
   color: #22223b;
+  border: #f4acb7;
+  height: 4vh;
+  width: 40%;
+  border-radius: 7px;
+  text-align: center;
 }

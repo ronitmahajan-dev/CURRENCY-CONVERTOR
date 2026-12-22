@@ -6,11 +6,15 @@
     <title>Currency-Converter</title>
     <link rel="stylesheet" href="mobile.css" />
     <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
     <script src="script.js" defer></script>
   </head>
   <body>
+    <p id="title">Currency Converter -</p>
     <div class="container">
-      <p id="title">Currency Converter -</p>
       <form class="converter">
         <div class="amount">
           <p>Enter Amount</p>
@@ -26,6 +30,7 @@
               <option value="JPY">Japanese yen</option>
             </select>
           </div>
+          <i class="fa-solid fa-arrow-right-arrow-left" id="icon"></i>
           <div class="to">
             <p>To</p>
             <select>
