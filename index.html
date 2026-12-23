@@ -2,10 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Currency-Converter</title>
     <link rel="stylesheet" href="mobile.css" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="laptop.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -14,38 +14,36 @@
   </head>
   <body>
     <p id="title">Currency Converter -</p>
-    <div class="container">
-      <form class="converter">
-        <div class="amount">
-          <p>Enter Amount</p>
-          <input value="1" type="text" />
+    <form class="converter">
+      <div class="amount">
+        <p>Enter Amount</p>
+        <input value="1" type="text" />
+      </div>
+      <div class="dropdown">
+        <div class="from">
+          <p>From</p>
+          <select>
+            <option value="INR">Indian rupee</option>
+            <option value="USD">American dollar</option>
+            <option value="AUD">Australian dollar</option>
+            <option value="JPY">Japanese yen</option>
+          </select>
         </div>
-        <div class="dropdown">
-          <div class="from">
-            <p>From</p>
-            <select>
-              <option value="INR">Indian rupee</option>
-              <option value="USD">American dollar</option>
-              <option value="AUD">Australian dollar</option>
-              <option value="JPY">Japanese yen</option>
-            </select>
-          </div>
-          <i class="fa-solid fa-arrow-right-arrow-left" id="icon"></i>
-          <div class="to">
-            <p>To</p>
-            <select>
-              <option value="INR">Indian rupee</option>
-              <option value="USD">American dollar</option>
-              <option value="AUD">Australian dollar</option>
-              <option value="JPY">Japanese yen</option>
-            </select>
-          </div>
+        <i class="fa-solid fa-arrow-right-arrow-left" id="icon"></i>
+        <div class="to">
+          <p>To</p>
+          <select>
+            <option value="INR">Indian rupee</option>
+            <option value="USD">American dollar</option>
+            <option value="AUD">Australian dollar</option>
+            <option value="JPY">Japanese yen</option>
+          </select>
         </div>
-        <div class="result">
-          <p>1 USD = 100 INR</p>
-          <button type="submit">Convert</button>
-        </div>
-      </form>
-    </div>
+      </div>
+      <div class="result">
+        <p>1 USD = 100 INR</p>
+        <button type="submit">Convert</button>
+      </div>
+    </form>
   </body>
 </html>

@@ -15,25 +15,31 @@ body {
   color: #4a4e69;
 }
 
+/* TITLE */
+
 #title {
-  height: 10vh;
+  margin-bottom: 5vh;
   text-align: center;
   font-size: clamp(1.8rem, 8vmin, 3rem);
   text-decoration: underline;
 }
+
+/* CONVERTER */
 
 .converter {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 6vh;
   height: 78dvh;
   width: clamp(280px, 90vw, 380px);
   background-color: #ffe5d9;
-  border-radius: 15px;
+  border-radius: 20px;
   font-size: 1.3rem;
+  box-shadow: 0 4px 12px 6px rgba(0, 0, 0, 0.15);
 }
+
+/* AMOUNT */
 
 .amount {
   display: flex;
@@ -43,6 +49,49 @@ body {
   width: 100%;
   gap: 1vh;
 }
+
+input {
+  height: 5vh;
+  width: 50%;
+  border-radius: 8px;
+  text-align: center;
+  border: white;
+  font-size: 1.2rem;
+  background-color: #fff6fb;
+  color: #4a4e69;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* DROPDOWN */
+
+.dropdown {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.7vh;
+  width: 100%;
+  margin: 6vh 0 9vh 0;
+}
+
+select {
+  color: #4a4e69;
+  height: 5vh;
+  width: 100%;
+  border-radius: 8px;
+  text-align: center;
+  border: white;
+  font-size: 1.18rem;
+  background-color: #fff6fb;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23333' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* FROM */
 
 .from {
   display: flex;
@@ -55,6 +104,15 @@ body {
 .from p {
   margin-bottom: 1vh;
 }
+
+/* ICON */
+
+#icon {
+  font-size: 2rem;
+  margin-top: 1.8vh;
+}
+
+/* TO */
 
 .to {
   display: flex;
@@ -72,40 +130,7 @@ body {
   margin-bottom: 1vh;
 }
 
-input {
-  height: 5vh;
-  width: 50%;
-  border-radius: 7px;
-  text-align: center;
-  border: white;
-  font-size: 1.2rem;
-  background-color: #ffffff;
-}
-
-.dropdown {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 1.5vh;
-  width: 100%;
-}
-
-select {
-  color: #4a4e69;
-  height: 5vh;
-  width: 100%;
-  border-radius: 7px;
-  text-align: center;
-  border: white;
-  font-size: 1.1rem;
-  background-color: #ffffff;
-}
-
-#icon {
-  font-size: 2rem;
-  margin-top: 2vh;
-}
+/* RESULT */
 
 .result {
   display: flex;
@@ -118,10 +143,13 @@ select {
 
 button {
   background-color: #f4acb7;
-  color: #22223b;
+  color: #35374a;
   border: #f4acb7;
   height: 4vh;
   width: 40%;
-  border-radius: 7px;
+  border-radius: 8px;
   text-align: center;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
 }
