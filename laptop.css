@@ -1,16 +1,24 @@
 @media screen and (width > 768px) {
+  /* CONVERTER */
+
   .converter {
     width: clamp(380px, 90vw, 480px);
     font-size: 2.1rem;
   }
 
+  /* AMOUNT */
+
   input {
     font-size: 1.35rem;
   }
 
+  /* DROPDOWN */
+
   select {
     font-size: 1.35rem;
   }
+
+  /* RESULT */
 
   button {
     font-size: 1.2rem;
