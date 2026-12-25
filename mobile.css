@@ -71,7 +71,15 @@ input {
   align-items: center;
   gap: 0.7vh;
   width: 100%;
-  margin: 6vh 0 9vh 0;
+  margin: 3vh 0 5vh 0;
+}
+
+.select {
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  width: 100%;
+  gap: 1.5vw;
 }
 
 select {
