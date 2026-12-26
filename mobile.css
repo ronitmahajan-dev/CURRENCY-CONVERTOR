@@ -62,6 +62,11 @@ input {
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
 }
 
+input,
+select:focus-visible {
+  outline: none;
+}
+
 /* DROPDOWN */
 
 .dropdown {
@@ -69,22 +74,26 @@ input {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 0.7vh;
   width: 100%;
   margin: 3vh 0 5vh 0;
+}
+
+img {
+  display: none;
 }
 
 .select {
   display: flex;
   justify-self: center;
   align-items: center;
+  height: 8vh;
   width: 100%;
   gap: 1.5vw;
 }
 
 select {
   color: #4a4e69;
-  height: 5vh;
+  height: 6vh;
   width: 100%;
   border-radius: 8px;
   text-align: center;
@@ -117,7 +126,7 @@ select {
 
 #icon {
   font-size: 2rem;
-  margin-top: 1.8vh;
+  margin-top: 3.5vh;
 }
 
 /* TO */
